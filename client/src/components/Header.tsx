@@ -849,7 +849,7 @@ export default function Header() {
                   </Link>
 
                   <Link
-                    href="/conference"
+                    href="/student-council"
                     className="block p-3 text-neutral-800 hover:bg-primary hover:text-white transition-colors whitespace-nowrap overflow-hidden text-ellipsis"
                   >
                     <i className="fas fa-users mr-2"></i>Student Council
